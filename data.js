@@ -1,6 +1,6 @@
 window.dashboardData = {
-  "updateTime": "2026-12-18 17:53:17",
-  "date": "2026-12-18",
+  "updateTime": "2026-12-19 17:16:56",
+  "date": "2026-12-19",
   "results": [
     {
       "symbol": "00403A.TW",
@@ -58,74 +58,12 @@ window.dashboardData = {
         }
       ],
       "compare": {
-        "prev_date": "2026-12-17",
-        "has_changes": true,
+        "prev_date": "2026-12-18",
+        "has_changes": false,
         "added": [],
         "removed": [],
-        "increased": [
-          {
-            "name": "台積電",
-            "code": "2330",
-            "weight": 17.08,
-            "diff": 0.4099999999999966
-          },
-          {
-            "name": "奇鋐",
-            "code": "3017",
-            "weight": 6.71,
-            "diff": 0.3799999999999999
-          },
-          {
-            "name": "健策",
-            "code": "3653",
-            "weight": 6.2,
-            "diff": 0.5099999999999998
-          },
-          {
-            "name": "欣興",
-            "code": "3037",
-            "weight": 4.31,
-            "diff": 0.27999999999999936
-          },
-          {
-            "name": "緯穎",
-            "code": "6669",
-            "weight": 3.22,
-            "diff": 0.5
-          },
-          {
-            "name": "日月光投控",
-            "code": "3711",
-            "weight": 3.01,
-            "diff": 0.2799999999999998
-          }
-        ],
-        "decreased": [
-          {
-            "name": "聯發科",
-            "code": "2454",
-            "weight": 7.07,
-            "diff": -0.009999999999999787
-          },
-          {
-            "name": "台光電",
-            "code": "2383",
-            "weight": 5.47,
-            "diff": -0.07000000000000028
-          },
-          {
-            "name": "創意",
-            "code": "3443",
-            "weight": 5.1,
-            "diff": -0.0600000000000005
-          },
-          {
-            "name": "旺矽",
-            "code": "6223",
-            "weight": 3.34,
-            "diff": -0.18000000000000016
-          }
-        ]
+        "increased": [],
+        "decreased": []
       }
     },
     {
@@ -184,68 +122,12 @@ window.dashboardData = {
         }
       ],
       "compare": {
-        "prev_date": "2026-12-17",
-        "has_changes": true,
+        "prev_date": "2026-12-18",
+        "has_changes": false,
         "added": [],
         "removed": [],
-        "increased": [
-          {
-            "name": "台灣積體電路製造",
-            "code": "2330",
-            "weight": 10.83,
-            "diff": 0.1899999999999995
-          },
-          {
-            "name": "健策精密工業",
-            "code": "3653",
-            "weight": 3.52,
-            "diff": 0.16000000000000014
-          },
-          {
-            "name": "川湖科技",
-            "code": "2059",
-            "weight": 3.33,
-            "diff": 0.010000000000000231
-          },
-          {
-            "name": "鴻海精密工業",
-            "code": "2317",
-            "weight": 3.17,
-            "diff": 0.040000000000000036
-          },
-          {
-            "name": "欣興電子",
-            "code": "3037",
-            "weight": 3.11,
-            "diff": 0.08000000000000007
-          },
-          {
-            "name": "台達電子工業",
-            "code": "2308",
-            "weight": 2.87,
-            "diff": 0.1299999999999999
-          }
-        ],
-        "decreased": [
-          {
-            "name": "台光電子材料",
-            "code": "2383",
-            "weight": 5.96,
-            "diff": -0.1900000000000004
-          },
-          {
-            "name": "南亞塑膠工業",
-            "code": "1303",
-            "weight": 3.87,
-            "diff": -0.10999999999999988
-          },
-          {
-            "name": "聯茂電子",
-            "code": "6213",
-            "weight": 3.09,
-            "diff": -0.10000000000000009
-          }
-        ]
+        "increased": [],
+        "decreased": []
       }
     },
     {
@@ -304,68 +186,12 @@ window.dashboardData = {
         }
       ],
       "compare": {
-        "prev_date": "2026-12-17",
-        "has_changes": true,
+        "prev_date": "2026-12-18",
+        "has_changes": false,
         "added": [],
         "removed": [],
-        "increased": [
-          {
-            "name": "台積電",
-            "code": "2330",
-            "weight": 17.01,
-            "diff": 0.5400000000000027
-          },
-          {
-            "name": "聯發科",
-            "code": "2454",
-            "weight": 6.89,
-            "diff": 0.14999999999999947
-          },
-          {
-            "name": "智邦",
-            "code": "2345",
-            "weight": 6.15,
-            "diff": 0.13000000000000078
-          },
-          {
-            "name": "健策",
-            "code": "3653",
-            "weight": 5.78,
-            "diff": 0.010000000000000675
-          },
-          {
-            "name": "台指期貨",
-            "code": "202701TX",
-            "weight": 4.7,
-            "diff": 0.08999999999999986
-          }
-        ],
-        "decreased": [
-          {
-            "name": "台光電",
-            "code": "2383",
-            "weight": 8.13,
-            "diff": -0.35999999999999943
-          },
-          {
-            "name": "奇鋐",
-            "code": "3017",
-            "weight": 7.67,
-            "diff": -0.11000000000000032
-          },
-          {
-            "name": "欣興",
-            "code": "3037",
-            "weight": 5.22,
-            "diff": -0.11000000000000032
-          },
-          {
-            "name": "旺矽",
-            "code": "6223",
-            "weight": 4.17,
-            "diff": -0.3899999999999997
-          }
-        ]
+        "increased": [],
+        "decreased": []
       }
     },
     {
@@ -424,74 +250,12 @@ window.dashboardData = {
         }
       ],
       "compare": {
-        "prev_date": "2026-12-17",
-        "has_changes": true,
+        "prev_date": "2026-12-18",
+        "has_changes": false,
         "added": [],
         "removed": [],
-        "increased": [
-          {
-            "name": "穩懋",
-            "code": "3105",
-            "weight": 10.6012,
-            "diff": 0.11990000000000123
-          },
-          {
-            "name": "聯發科",
-            "code": "2454",
-            "weight": 8.903,
-            "diff": 0.13429999999999964
-          },
-          {
-            "name": "台積電",
-            "code": "2330",
-            "weight": 8.7626,
-            "diff": 0.2273000000000014
-          },
-          {
-            "name": "亞翔",
-            "code": "6139",
-            "weight": 5.921,
-            "diff": 0.09780000000000033
-          },
-          {
-            "name": "昇達科",
-            "code": "3491",
-            "weight": 5.59,
-            "diff": 0.34079999999999977
-          }
-        ],
-        "decreased": [
-          {
-            "name": "台光電",
-            "code": "2383",
-            "weight": 3.5746,
-            "diff": -0.1809999999999996
-          },
-          {
-            "name": "奇鋐",
-            "code": "3017",
-            "weight": 3.0173,
-            "diff": -0.06040000000000001
-          },
-          {
-            "name": "旺矽",
-            "code": "6223",
-            "weight": 2.8889,
-            "diff": -0.2892000000000001
-          },
-          {
-            "name": "大立光",
-            "code": "3008",
-            "weight": 2.7886,
-            "diff": -0.14439999999999964
-          },
-          {
-            "name": "日月光投控",
-            "code": "3711",
-            "weight": 2.5451,
-            "diff": -0.013799999999999812
-          }
-        ]
+        "increased": [],
+        "decreased": []
       }
     },
     {
@@ -550,74 +314,12 @@ window.dashboardData = {
         }
       ],
       "compare": {
-        "prev_date": "2026-12-17",
-        "has_changes": true,
+        "prev_date": "2026-12-18",
+        "has_changes": false,
         "added": [],
         "removed": [],
-        "increased": [
-          {
-            "name": "台積電",
-            "code": "2330",
-            "weight": 6.7668,
-            "diff": 0.2229000000000001
-          },
-          {
-            "name": "智邦",
-            "code": "2345",
-            "weight": 6.3718,
-            "diff": 0.14080000000000048
-          },
-          {
-            "name": "高力",
-            "code": "8996",
-            "weight": 6.0582,
-            "diff": 0.6052
-          },
-          {
-            "name": "聯發科",
-            "code": "2454",
-            "weight": 4.3695,
-            "diff": 0.09690000000000065
-          },
-          {
-            "name": "世芯-KY",
-            "code": "3661",
-            "weight": 4.2887,
-            "diff": 0.1684000000000001
-          }
-        ],
-        "decreased": [
-          {
-            "name": "台光電",
-            "code": "2383",
-            "weight": 5.9605,
-            "diff": -0.25680000000000014
-          },
-          {
-            "name": "奇鋐",
-            "code": "3017",
-            "weight": 5.8962,
-            "diff": -0.07479999999999976
-          },
-          {
-            "name": "欣興",
-            "code": "3037",
-            "weight": 4.905,
-            "diff": -0.09309999999999974
-          },
-          {
-            "name": "創意",
-            "code": "3443",
-            "weight": 4.3536,
-            "diff": -0.012599999999999945
-          },
-          {
-            "name": "大立光",
-            "code": "3008",
-            "weight": 4.2639,
-            "diff": -0.18870000000000076
-          }
-        ]
+        "increased": [],
+        "decreased": []
       }
     },
     {
@@ -676,82 +378,12 @@ window.dashboardData = {
         }
       ],
       "compare": {
-        "prev_date": "2026-12-17",
-        "has_changes": true,
-        "added": [
-          {
-            "name": "臺股期貨",
-            "code": "202701TX",
-            "weight": 1.63,
-            "diff": 1.63
-          }
-        ],
-        "removed": [
-          {
-            "name": "長榮",
-            "code": "2603",
-            "weight": 1.63,
-            "diff": -1.63
-          }
-        ],
-        "increased": [
-          {
-            "name": "台積電",
-            "code": "2330",
-            "weight": 43.5,
-            "diff": 0.5
-          },
-          {
-            "name": "富邦金",
-            "code": "2881",
-            "weight": 3.97,
-            "diff": 0.06000000000000005
-          },
-          {
-            "name": "鴻海",
-            "code": "2317",
-            "weight": 3.1,
-            "diff": 0.020000000000000018
-          },
-          {
-            "name": "台達電",
-            "code": "2308",
-            "weight": 2.5,
-            "diff": 0.08999999999999986
-          },
-          {
-            "name": "日月光投控",
-            "code": "3711",
-            "weight": 1.96,
-            "diff": 0.050000000000000044
-          }
-        ],
-        "decreased": [
-          {
-            "name": "聯發科",
-            "code": "2454",
-            "weight": 6.14,
-            "diff": -0.05000000000000071
-          },
-          {
-            "name": "中信金",
-            "code": "2891",
-            "weight": 3.12,
-            "diff": -0.22999999999999998
-          },
-          {
-            "name": "國泰金",
-            "code": "2882",
-            "weight": 2.8,
-            "diff": -0.010000000000000231
-          },
-          {
-            "name": "中華電",
-            "code": "2412",
-            "weight": 2.67,
-            "diff": -0.1299999999999999
-          }
-        ]
+        "prev_date": "2026-12-18",
+        "has_changes": false,
+        "added": [],
+        "removed": [],
+        "increased": [],
+        "decreased": []
       }
     },
     {
@@ -810,68 +442,12 @@ window.dashboardData = {
         }
       ],
       "compare": {
-        "prev_date": "2026-12-17",
-        "has_changes": true,
+        "prev_date": "2026-12-18",
+        "has_changes": false,
         "added": [],
         "removed": [],
-        "increased": [
-          {
-            "name": "台積電",
-            "code": "2330",
-            "weight": 12.59,
-            "diff": 0.40000000000000036
-          },
-          {
-            "name": "聯發科",
-            "code": "2454",
-            "weight": 7.22,
-            "diff": 0.14999999999999947
-          },
-          {
-            "name": "智邦",
-            "code": "2345",
-            "weight": 4.98,
-            "diff": 0.11000000000000032
-          },
-          {
-            "name": "健策",
-            "code": "3653",
-            "weight": 4.64,
-            "diff": 0.009999999999999787
-          }
-        ],
-        "decreased": [
-          {
-            "name": "台光電",
-            "code": "2383",
-            "weight": 7.46,
-            "diff": -0.33000000000000007
-          },
-          {
-            "name": "奇鋐",
-            "code": "3017",
-            "weight": 6.28,
-            "diff": -0.08000000000000007
-          },
-          {
-            "name": "欣興",
-            "code": "3037",
-            "weight": 4.83,
-            "diff": -0.08999999999999986
-          },
-          {
-            "name": "創意電子",
-            "code": "3443",
-            "weight": 4.76,
-            "diff": -0.020000000000000462
-          },
-          {
-            "name": "旺矽",
-            "code": "6223",
-            "weight": 3.14,
-            "diff": -0.29000000000000004
-          }
-        ]
+        "increased": [],
+        "decreased": []
       }
     },
     {
@@ -930,74 +506,12 @@ window.dashboardData = {
         }
       ],
       "compare": {
-        "prev_date": "2026-12-17",
-        "has_changes": true,
+        "prev_date": "2026-12-18",
+        "has_changes": false,
         "added": [],
         "removed": [],
-        "increased": [
-          {
-            "name": "台灣積體",
-            "code": "2330",
-            "weight": 15.991,
-            "diff": 0.20399999999999885
-          },
-          {
-            "name": "奇鋐科技",
-            "code": "3017",
-            "weight": 8.483,
-            "diff": 0.18299999999999983
-          },
-          {
-            "name": "欣興電子",
-            "code": "3037",
-            "weight": 6.907,
-            "diff": 0.14100000000000001
-          },
-          {
-            "name": "健策精密",
-            "code": "3653",
-            "weight": 4.899,
-            "diff": 0.20500000000000007
-          },
-          {
-            "name": "智邦科技",
-            "code": "2345",
-            "weight": 4.846,
-            "diff": 0.19599999999999973
-          },
-          {
-            "name": "日月光投",
-            "code": "3711",
-            "weight": 4.75,
-            "diff": 0.13600000000000012
-          }
-        ],
-        "decreased": [
-          {
-            "name": "台光電子",
-            "code": "2383",
-            "weight": 10.311,
-            "diff": -0.38400000000000034
-          },
-          {
-            "name": "聯發科技",
-            "code": "2454",
-            "weight": 8.536,
-            "diff": -0.03700000000000081
-          },
-          {
-            "name": "川湖科技",
-            "code": "2059",
-            "weight": 6.063,
-            "diff": -0.009000000000000341
-          },
-          {
-            "name": "南亞塑膠",
-            "code": "1303",
-            "weight": 5.559,
-            "diff": -0.1849999999999996
-          }
-        ]
+        "increased": [],
+        "decreased": []
       }
     },
     {
@@ -1056,7 +570,7 @@ window.dashboardData = {
         }
       ],
       "compare": {
-        "prev_date": "2026-12-17",
+        "prev_date": "2026-12-18",
         "has_changes": false,
         "added": [],
         "removed": [],
@@ -1120,7 +634,7 @@ window.dashboardData = {
         }
       ],
       "compare": {
-        "prev_date": "2026-12-17",
+        "prev_date": "2026-12-18",
         "has_changes": false,
         "added": [],
         "removed": [],
@@ -1184,7 +698,7 @@ window.dashboardData = {
         }
       ],
       "compare": {
-        "prev_date": "2026-12-17",
+        "prev_date": "2026-12-18",
         "has_changes": false,
         "added": [],
         "removed": [],
@@ -1248,7 +762,7 @@ window.dashboardData = {
         }
       ],
       "compare": {
-        "prev_date": "2026-12-17",
+        "prev_date": "2026-12-18",
         "has_changes": false,
         "added": [],
         "removed": [],
@@ -1312,7 +826,7 @@ window.dashboardData = {
         }
       ],
       "compare": {
-        "prev_date": "2026-12-17",
+        "prev_date": "2026-12-18",
         "has_changes": false,
         "added": [],
         "removed": [],
@@ -1376,7 +890,7 @@ window.dashboardData = {
         }
       ],
       "compare": {
-        "prev_date": "2026-12-17",
+        "prev_date": "2026-12-18",
         "has_changes": false,
         "added": [],
         "removed": [],
@@ -1440,7 +954,7 @@ window.dashboardData = {
         }
       ],
       "compare": {
-        "prev_date": "2026-12-17",
+        "prev_date": "2026-12-18",
         "has_changes": false,
         "added": [],
         "removed": [],
@@ -1504,7 +1018,7 @@ window.dashboardData = {
         }
       ],
       "compare": {
-        "prev_date": "2026-12-17",
+        "prev_date": "2026-12-18",
         "has_changes": false,
         "added": [],
         "removed": [],
